@@ -1,266 +1,141 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff41,100:0d1117&height=200&section=header&text=NANDHANA%20S%20K&fontSize=50&fontColor=00ff41&animation=twinkling&fontAlignY=35&desc=_%20AI%20Engineer%20%7C%20Data%20Scientist%20%7C%20Full%20Stack%20Dev%20_&descAlignY=60&descSize=18&descColor=38bdae" width="100%"/>
-</div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=800&lines=%3E+Initializing+Nandhana_SK.exe...;%3E+Loading+AI+%26+ML+modules...+%5BOK%5D;%3E+Deepfake+Detector+deployed+successfully;%3E+LeetCode+400%2B+problems+solved+%5B1700+rating%5D;%3E+System+ready.+Let%27s+build+something+epic+%F0%9F%9A%80" alt="Typing SVG" />
-</div>
+# Nandhana S K
 
-<br/>
+**AI & Data Science Student · Machine Learning · Full Stack Development**
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=nandhanask26-sketch&style=for-the-badge&color=00ff41&label=PROFILE+VIEWS&labelColor=0d1117" />
-  <img src="https://img.shields.io/github/followers/nandhanask26-sketch?style=for-the-badge&color=00ff41&labelColor=0d1117&label=FOLLOWERS" />
-  <img src="https://img.shields.io/badge/OPEN%20TO-OPPORTUNITIES-00ff41?style=for-the-badge&labelColor=0d1117" />
-</div>
+B.Tech Artificial Intelligence and Data Science at Chennai Institute of Technology · Chennai, India
 
----
-
-<img align="right" width="360" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
-
-```python
-#!/usr/bin/env python3
-# ╔══════════════════════════════════════╗
-# ║       nandhana_sk.py  v2.0          ║
-# ╚══════════════════════════════════════╝
-
-class NandhanaSK:
-
-    # Hi, I'm Nandhana S K
-
-### AI & Data Science Student | Machine Learning, Generative AI & Computer Vision Enthusiast
-
-Chennai, India
-
-B.Tech Artificial Intelligence & Data Science (2024–2028) | CGPA: 8.0/10
-
-* Solved 400+ LeetCode Problems (Peak Rating: 1700)
-* AWS Cloud Practitioner Certified
-* Cisco Cybersecurity Essentials Certified
-* Cisco AI & Data Science Certified
-* NPTEL Certified in Internet of Things (IoT)
-* WorldQuant University Applied Data Science Lab Graduate
-
-Areas of Interest:
-Machine Learning • Computer Vision • Generative AI • Large Language Models (LLMs) • Data Science
-
-Currently Learning:
-Retrieval-Augmented Generation (RAG) • Deep Learning • Cloud Technologies • Advanced Data Structures & Algorithms
-
-Email: [nandhanask26@gmail.com](mailto:nandhanask26@gmail.com)
-
-
-    stack = {
-        "languages" : ["Python","Java","C","C++","JS","SQL"],
-        "frontend"  : ["HTML","CSS","React","React Native"],
-        "ml_ai"     : ["TensorFlow","CNN","LSTM","MTCNN","Gradio"],
-        "tools"     : ["Git","VS Code","Google Colab","AWS", "service now"],
-    }
-
-    hobbies = ["Competitive Coding 💻","Problem Solving 🧩",
-               "Building AI Projects 🤖","Exploring New Tech 🔭"]
-
-    fun_fact = "Built a Deepfake Detector from scratch 🕵️"
-
-    def motto(self) -> str:
-        return ">>> Code it. Train it. Deploy it. 🚀"
-
-print(NandhanaSK().motto())
-# OUTPUT: >>> Code it. Train it. Deploy it. 🚀
-```
-
-<br clear="right"/>
-
----
-
-## ⚡ Arsenal — Tech Stack
-
-<div align="center">
-
-### 💻 Languages
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00ff41)
-![Java](https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=00ff41)
-![C](https://img.shields.io/badge/C-0d1117?style=for-the-badge&logo=c&logoColor=00ff41)
-![C++](https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00ff41)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![SQL](https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=mysql&logoColor=00ff41)
-
-### 🧠 AI / ML / Data Science
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0d1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
-![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=00ff41)
-![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=00ff41)
-![Gradio](https://img.shields.io/badge/Gradio-0d1117?style=for-the-badge&logo=gradio&logoColor=FF7C00)
-![CNN LSTM](https://img.shields.io/badge/CNN%2FLSTM%2FMTCNN-0d1117?style=for-the-badge&logo=pytorch&logoColor=00ff41)
-
-### 🌐 Web & Frontend
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=1572B6)
-
-### ☁️ Cloud & Tools
-![AWS](https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=ffffff)
-![VS Code](https://img.shields.io/badge/VS_Code-0d1117?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC)
-![Google Colab](https://img.shields.io/badge/Google_Colab-0d1117?style=for-the-badge&logo=google-colab&logoColor=F9AB00)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nandhana--s--k-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nandhana-s-k)
+[![Email](https://img.shields.io/badge/Email-nandhanask26%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nandhanask26@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-nandhanask26-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/nandhanask26/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-nandhanask26-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/nandhanask26)
+![Open to](https://img.shields.io/badge/Open%20to-Internships%20%26%20Opportunities-2EA44F?style=flat-square)
 
 </div>
 
 ---
 
-## 📊 GitHub Intelligence
+## About Me
+
+I'm a B.Tech student who enjoys turning ideas into working products. My work sits at the intersection of **machine learning**, **generative AI**, and **full-stack development**. I have built a deepfake detector with deep learning, a RAG-based DevOps assistant, and enterprise project-management solutions on ServiceNow.
+
+I also enjoy problem solving. I have solved **700+ problems on LeetCode** (peak rating **1963**), and I'm currently exploring RAG pipelines, LLMs, and cloud technologies.
+
+- Currently learning: RAG pipelines, LLM fine-tuning, AWS, and advanced DSA
+- Looking for: internships and opportunities in AI/ML and software development
+- Reach me at: [nandhanask26@gmail.com](mailto:nandhanask26@gmail.com)
+
+---
+
+## Featured Projects
+
+| Project | Tech Stack | What it does |
+|---|---|---|
+| **[NexAgent: Git & Incident Analysis System](https://github.com/nandhanask26-sketch?tab=repositories)** | `Python` `RAG` `Qdrant` `Redis` `Multi-Agent` | AI-powered DevOps assistant that analyses Git repositories, diagnoses incidents, and finds root causes, reducing manual troubleshooting. |
+| **[Deepfake Face Detection System](https://github.com/nandhanask26-sketch?tab=repositories)** | `Python` `MTCNN` `CNN` `LSTM` `Gradio` | Detects deepfake faces in videos using spatial and temporal features, with a real-time Gradio web interface. |
+| **[Strategic Portfolio Management (SPM) System](https://github.com/nandhanask26-sketch?tab=repositories)** | `ServiceNow` `SPM` | End-to-end project management solution covering demand, projects, cost, benefits, resources, risks, workflows, and dashboards. |
+| **[Student Feedback Tracker](https://github.com/nandhanask26-sketch?tab=repositories)** | `JavaScript` `HTML` `CSS` | Responsive feedback application with dynamic UI rendering and DOM manipulation. |
+
+---
+
+## Experience
+
+**ServiceNow SPM Intern** · Cube Simple, Tidel Park, Chennai · *May 2026*
+- Worked hands-on with ServiceNow modules including ITSM, ITOM, GRC, and Strategic Portfolio Management.
+- Built an end-to-end SPM project covering demand management, planning, resource allocation, cost, benefits, and risk.
+
+**Full Stack Web Development Intern** · Aimfotech · *Nov 2025 – Dec 2025*
+- Designed and built a responsive ice-cream themed website with Sign-In and Sign-Up pages.
+- Worked with HTML, CSS, JavaScript, DOM manipulation, and event handling.
+
+**Data Science Intern** · Tech Maven, Chennai · *Jun 2025 – Jul 2025*
+- Worked with real-world datasets end to end, from cleaning and EDA to model training and visualization.
+- Applied supervised learning algorithms to practical problems using Python, Pandas, and NumPy.
+
+---
+
+## Technical Skills
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**AI / ML / Data Science**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG%20%26%20LLMs-6E40C9?style=flat-square)
+
+**Web & Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Databases, Cloud & Tools**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-62D84E?style=flat-square&logo=servicenow&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
+
+---
+
+## Education
+
+**Chennai Institute of Technology, Chennai** · B.Tech, Artificial Intelligence and Data Science · *2024 – 2028* · CGPA: **8.16 / 10** (current)
+
+Coursework: Generative AI, Deep Learning, Data Science, Operating Systems, Software Engineering, Database Management Systems
+
+---
+
+## Certifications
+
+- **AWS:** Cloud Practitioner Essentials
+- **Cisco:** Cybersecurity, Modern AI, CCNA
+- **NPTEL:** Introduction to Internet of Things; Data Analytics with Python
+- **WorldQuant University:** Applied Data Science Lab
+
+---
+
+## Competitive Programming & Achievements
+
+| Platform | Highlights |
+|---|---|
+| **LeetCode** | 700+ problems solved · Peak rating 1963 · Knight badge · Global rank 357 in Contest 185 |
+| **CodeChef** | 91 problems solved · Peak rating 1267 |
+
+- Finalist, **NIT Trichy Kanini Hackathon 2025**
+- Top 6 finalist among 250+ teams, **PRISM Hackathon** (NEO technical club, CIT)
+
+---
+
+## GitHub Activity
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=nandhanask26-sketch&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9&border_radius=10"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandhanask26-sketch&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00ff41&text_color=c9d1d9&langs_count=8&border_radius=10"/>
-</div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=nandhanask26-sketch&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" alt="GitHub Streak"/>
-</div>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=nandhanask26-sketch&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=default" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandhanask26-sketch&layout=compact&hide_border=true&langs_count=8&theme=default" alt="Top languages" />
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nandhanask26-sketch&theme=tokyo-night&bg_color=0d1117&color=00ff41&line=00ff41&point=38bdae&area=true&hide_border=true" width="100%"/>
 </div>
 
 ---
 
-## 🏆 Trophy Cabinet
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nandhanask26-sketch&theme=matrix&no-frame=true&no-bg=true&row=1&column=7&margin-w=4"/>
-</div>
-
----
-
-## 💼 Mission Log — Experience
-
-<details>
-  <summary><b>🟢 Tech Maven — Data Science Intern | Jun 2025 – Jul 2025 | Chennai</b></summary>
-  <br/>
-
-  > `Python` `Pandas` `NumPy` `EDA` `Machine Learning` `Data Visualization`
-
-  - 🔹 Tackled real-world datasets end-to-end — from raw data to actionable predictions
-  - 🔹 Built complete ML pipelines: data cleaning → EDA → model training → visualization
-  - 🔹 Applied supervised learning algorithms to solve practical business problems
-  - 🔹 Sharpened problem-solving instincts through live industry exposure
-
-</details>
-
-<details>
-  <summary><b>🟢 AimfoTech — Full Stack Web Dev Intern | Nov 2025 – Dec 2025 | Remote</b></summary>
-  <br/>
-
-  > `HTML` `CSS` `JavaScript` `Responsive Design` `DOM Manipulation`
-
-  - 🔹 Built a complete ice-cream themed website and Sign-In/Sign-Up pages from scratch
-  - 🔹 Applied responsive design principles for seamless cross-device experiences
-  - 🔹 Mastered DOM manipulation, event handling, and client-side data management
-  - 🔹 Delivered clean, structured, production-ready frontend code
-
-</details>
-
----
-
-## 🚀 Project Deployments
-
 <div align="center">
 
-| 🛸 Project | 🔧 Stack | 📈 Highlights |
-|-----------|---------|--------------|
-| [**🕵️ Deepfake Face Detection System**](https://github.com/nandhanask26-sketch) | `Python` `MTCNN` `CNN` `LSTM` `Gradio` | Real-time AI deepfake detector · LSTM temporal modeling · Live Gradio web UI |
-| [**📋 Student Feedback Tracker**](https://github.com/nandhanask26-sketch) | `JavaScript` `HTML` `CSS` | Responsive feedback app · Dynamic UI rendering · DOM manipulation |
+If you'd like to collaborate or have an opportunity in mind, feel free to reach out via [LinkedIn](https://linkedin.com/in/nandhana-s-k) or [email](mailto:nandhanask26@gmail.com).
 
 </div>
-
----
-
-## 🏅 Achievements Unlocked
-
-<div align="center">
-
-| ⚡ | Achievement | Score |
-|----|------------|-------|
-| 🧩 | **LeetCode Warrior** | **400+** problems · Peak Rating: **1700** |
-| 🍴 | **CodeChef Coder** | **51** problems · Peak Rating: **1041** |
-| ☁️ | **AWS Cloud Practitioner** | Certified — Amazon Web Services |
-| 🔐 | **Cisco Cybersecurity** | Certified — Cybersecurity Essentials |
-| 🤖 | **Cisco AI & Data Science** | Certified — Modern AI Fundamentals |
-| 📡 | **NPTEL — IoT** | Completed — Introduction to Internet of Things |
-| 📊 | **WorldQuant University** | Applied Data Science Lab Graduate |
-
-</div>
-
----
-
-## 🎓 Academic Profile
-
-<div align="center">
-
-| 🎓 Degree | 🏛️ Institution | 📅 Year | 🏆 CGPA |
-|----------|--------------|--------|---------|
-| B.Tech — AI & Data Science | Chennai Institute of Technology | 2024 – 2028 | **8.0 / 10** |
-
-**Core Modules:** `Generative AI` `Deep Learning` `Data Science` `OS` `Software Engineering` `DBMS`
-
-</div>
-
----
-
-## 🌱 Currently Hacking On
-
-```bash
-$ cat learning_queue.txt
-
-🤖 Generative AI  →  Prompt Engineering · LLM Fine-tuning · RAG Pipelines
-🧠 LLMs           →  Transformer Architecture · HuggingFace · LangChain
-🧱 DSA            →  Dynamic Programming · Advanced Graphs · Trees
-☁️  AWS            →  EC2 · S3 · Lambda · Cloud Architecture
-🌐 Full Stack     →  React Advanced · REST APIs · Node.js
-
-$ echo "Never stop learning 🚀"
-Never stop learning 🚀
-```
-
----
-
-## 🎮 Beyond the Terminal
-
-```python
-life_outside_code = {
-    "competitive_coding" : "LeetCode & CodeChef daily grind 💻",
-    "ai_projects"        : "Building weird & wonderful ML things 🤖",
-    "exploring_tech"     : "Reading papers & new frameworks 🔭",
-    "problem_solving"    : "Breaking down complex problems for fun 🧩",
-    "goal_2025"          : "Land first SDE/ML internship + crack DSA 🎯",
-    "dream"              : "Build AI that actually helps people 🌍",
-}
-```
-
----
-
-## 🌐 Connect — Enter the Matrix
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff41)](https://linkedin.com/in/nandhana-s-k)
-[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00ff41)](https://github.com/nandhanask26-sketch)
-[![Gmail](https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff41)](mailto:nandhanask26@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/nandhanask26/)
-[![CodeChef](https://img.shields.io/badge/CodeChef-0d1117?style=for-the-badge&logo=codechef&logoColor=00ff41)](https://www.codechef.com/users/nandhanask26)
-
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=nandhanask26-sketch&style=for-the-badge&color=00ff41&label=TOTAL+VISITORS&labelColor=0d1117"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=500&color=00FF41&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!+%F0%9F%99%8F;Feel+free+to+explore+my+repos+%F0%9F%94%8D;Let%27s+connect+and+build+something+awesome+%F0%9F%9A%80" alt="footer typing" />
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff41,100:0d1117&height=120&section=footer&animation=twinkling" width="100%"/>
