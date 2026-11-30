@@ -32,10 +32,10 @@ I also enjoy problem solving. I have solved **700+ problems on LeetCode** (peak 
 
 | Project | Tech Stack | What it does |
 |---|---|---|
-| **[NexAgent: Git & Incident Analysis System]** | `Python` `RAG` `Qdrant` `Redis` `Multi-Agent` | AI-powered DevOps assistant that analyses Git repositories, diagnoses incidents, and finds root causes, reducing manual troubleshooting. |
-| **[Deepfake Face Detection System](https://github.com/nandhanask26-sketch?tab=repositories)** | `Python` `MTCNN` `CNN` `LSTM` `Gradio` | Detects deepfake faces in videos using spatial and temporal features, with a real-time Gradio web interface. |
-| **[Strategic Portfolio Management (SPM) System](https://github.com/nandhanask26-sketch?tab=repositories)** | `ServiceNow` `SPM` | End-to-end project management solution covering demand, projects, cost, benefits, resources, risks, workflows, and dashboards. |
-| **[Student Feedback Tracker](https://github.com/nandhanask26-sketch?tab=repositories)** | `JavaScript` `HTML` `CSS` | Responsive feedback application with dynamic UI rendering and DOM manipulation. |
+| **NexAgent: Git & Incident Analysis System** | `Python` `RAG` `Qdrant` `Redis` `Multi-Agent` | AI-powered DevOps assistant that analyses Git repositories, diagnoses incidents, and finds root causes, reducing manual troubleshooting. |
+| **Deepfake Face Detection System** | `Python` `MTCNN` `CNN` `LSTM` `Gradio` | Detects deepfake faces in videos using spatial and temporal features, with a real-time Gradio web interface. |
+| **Strategic Portfolio Management (SPM) System** | `ServiceNow` `SPM` | End-to-end project management solution covering demand, projects, cost, benefits, resources, risks, workflows, and dashboards. |
+| **Student Feedback Tracker** | `JavaScript` `HTML` `CSS` | Responsive feedback application with dynamic UI rendering and DOM manipulation. |
 
 ---
 
