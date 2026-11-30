@@ -124,9 +124,7 @@ Coursework: Generative AI, Deep Learning, Data Science, Operating Systems, Softw
 
 ## GitHub Activity
 
-<div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nandhanask26-sketch&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=default" alt="GitHub stats" />
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandhanask26-sketch&layout=compact&hide_border=true&langs_count=8&theme=default" alt="Top languages" />
 
 </div>
