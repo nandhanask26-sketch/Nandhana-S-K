@@ -10,7 +10,6 @@ B.Tech Artificial Intelligence and Data Science at Chennai Institute of Technolo
 [![Email](https://img.shields.io/badge/Email-nandhanask26%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:nandhanask26@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-nandhanask26-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/nandhanask26/)
 [![CodeChef](https://img.shields.io/badge/CodeChef-nandhanask26-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/nandhanask26)
-![Open to](https://img.shields.io/badge/Open%20to-Internships%20%26%20Opportunities-2EA44F?style=flat-square)
 
 </div>
 
